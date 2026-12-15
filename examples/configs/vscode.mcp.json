@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "blendicons": {
+      "type": "http",
+      "url": "https://mcp.blendicons.com/mcp?src=vscode"
+    }
+  }
+}

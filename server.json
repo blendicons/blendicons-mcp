@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.blendicons.mcp/icons",
+  "title": "BlendIcons",
+  "description": "Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
+  "websiteUrl": "https://blendicons.com/mcp",
+  "version": "0.1.2",
+  "icons": [
+    {
+      "src": "https://blendicons.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://blendicons.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.blendicons.com/mcp"
+    }
+  ]
+}

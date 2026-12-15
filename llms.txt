@@ -1,0 +1,21 @@
+# BlendIcons MCP
+
+> BlendIcons is a free icon library: 184K+ logo-free SVG icons in 8 matching styles. This repository is the BlendIcons MCP server guide and agent kit. The hosted remote MCP server is https://mcp.blendicons.com/mcp (Streamable HTTP, no key).
+
+## Use it
+
+- [README](https://github.com/blendicons/blendicons-mcp/blob/main/README.md): install for Claude, ChatGPT, Cursor, VS Code, Windsurf, Gemini CLI, Codex
+- [AGENTS.md](https://github.com/blendicons/blendicons-mcp/blob/main/AGENTS.md): how an agent should pick and insert icons
+- [Claude Agent Skill](https://github.com/blendicons/blendicons-mcp/blob/main/skills/blendicons/SKILL.md)
+- [No-MCP fallback](https://github.com/blendicons/blendicons-mcp/blob/main/docs/no-mcp-fallback.md)
+
+## Tools
+
+- search_icons: query, style, limit (max 24), page (max 5)
+- get_icon: id, format (svg, jsx, tsx, vue, data-uri), style, size, color
+- list_styles, list_categories
+
+## Site
+
+- [BlendIcons](https://blendicons.com/): browse and download
+- [License](https://blendicons.com/page/licence)
