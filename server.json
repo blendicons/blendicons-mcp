@@ -4,7 +4,7 @@
   "title": "BlendIcons",
   "description": "Search 184K+ logo-free icons in 8 styles and insert them as SVG, React or Vue code.",
   "websiteUrl": "https://blendicons.com/mcp",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icons": [
     {
       "src": "https://blendicons.com/favicon.svg",
@@ -26,5 +26,9 @@
       "type": "streamable-http",
       "url": "https://mcp.blendicons.com/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/blendicons/blendicons-mcp",
+    "source": "github"
+  }
 }
