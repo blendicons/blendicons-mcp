@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="BlendIcons: 184K+ free icons in one prompt" width="860">
+<img src="assets/hero.png" alt="BlendIcons: 350K+ static and animated icons in one prompt" width="860">
 
 # BlendIcons MCP
 
-**Give any AI assistant 184,000+ free, logo-free SVG icons in 8 styles. Search by keyword, get clean SVG, React, Vue or a data URI.**
+**Give any AI assistant 350K+ free, logo-free static and animated icons in 8 styles. Search by keyword, get clean SVG, React, Vue or a data URI.**
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.blendicons.mcp%2Ficons-161616)](https://registry.modelcontextprotocol.io/v0/servers?search=com.blendicons.mcp)
 [![License: MIT](https://img.shields.io/badge/code-MIT-161616.svg)](LICENSE)
@@ -26,13 +26,43 @@ BlendIcons MCP is a **hosted, read-only, no-login** [Model Context Protocol](htt
 https://mcp.blendicons.com/mcp
 ```
 
-- **184K+ icons, 8 matching styles:** Light, Regular, Bold, Color, Filled Line, Duotone, Fresh, Solid Line.
+- **350K+ static and animated icons, 8 matching styles:** Light, Regular, Bold, Color, Filled Line, Duotone, Fresh, Solid Line.
 - **Same icon, any style:** ask for the Bold version of a Regular icon and keep a UI consistent.
 - **Output you can paste:** SVG, JSX/TSX component, Vue SFC or data URI, with size and color.
 - **Logo-free:** no brand logos mixed into the results.
 - **Nothing to run:** Streamable HTTP remote server. No API key, no account, no local process.
 
-## Install
+## Install the skill in one command
+
+```bash
+npx skills add blendicons/blendicons-mcp -g
+```
+
+This installs the `blendicons` skill, which teaches Claude Code, Codex, Cursor, VS Code (GitHub Copilot), Windsurf, Gemini CLI and other agents supported by the [skills CLI](https://skills.sh) to fetch real BlendIcons instead of drawing icons or using emojis. Drop `-g` to install it only in the current project. Then connect the MCP server (below) so the agent can fetch icons directly.
+
+<details>
+<summary>Plugin install (Claude Code, Codex, Cursor)</summary>
+
+**Claude Code**
+
+```text
+/plugin marketplace add blendicons/blendicons-mcp
+/plugin install blendicons@blendicons
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add blendicons/blendicons-mcp
+```
+
+**Cursor**
+
+Open **Settings, Plugins**, paste `https://github.com/blendicons/blendicons-mcp`, and click **Install**.
+
+</details>
+
+## Connect the MCP server
 
 Pick your tool. Every option uses the same URL: `https://mcp.blendicons.com/mcp`
 
@@ -186,7 +216,9 @@ Not every AI tool speaks MCP, and every agent behaves better with instructions. 
 |---|---|
 | [`AGENTS.md`](AGENTS.md) | Codex, Cursor, Copilot, Jules, Aider and any tool that reads `AGENTS.md` |
 | [`prompts/blendicons-agent-prompt.md`](prompts/blendicons-agent-prompt.md) | Paste into any system prompt, custom GPT or project instructions |
-| [`skills/blendicons/SKILL.md`](skills/blendicons/SKILL.md) | Claude Agent Skill (copy the folder to `~/.claude/skills/` or `.claude/skills/`) |
+| [`SKILL.md`](SKILL.md) | The `blendicons` skill installed by `npx skills add blendicons/blendicons-mcp -g` |
+| [`skills/blendicons/SKILL.md`](skills/blendicons/SKILL.md) | Same skill, plugin layout for Claude Code, Codex and Cursor (or copy the folder to `~/.claude/skills/`) |
+| [`snippets/CLAUDE.md`](snippets/CLAUDE.md), [`snippets/DESIGN.md`](snippets/DESIGN.md) | Drop-in icon rules for `CLAUDE.md`, `AGENTS.md` or `DESIGN.md` |
 | [`examples/cursor/.cursor/rules/blendicons.mdc`](examples/cursor/.cursor/rules/blendicons.mdc) | Cursor rule |
 | [`docs/no-mcp-fallback.md`](docs/no-mcp-fallback.md) | Fetching icons with plain HTTP when MCP is unavailable |
 | [`llms.txt`](llms.txt) | A compact map for AI crawlers |
@@ -204,7 +236,7 @@ The **icons** are not covered by the MIT License: they follow the [BlendIcons li
 
 ## Links
 
-- Browse 184K+ icons on [blendicons.com](https://blendicons.com/?utm_source=github&utm_medium=readme&utm_campaign=blendicons-mcp)
+- Browse 350K+ icons on [blendicons.com](https://blendicons.com/?utm_source=github&utm_medium=readme&utm_campaign=blendicons-mcp)
 - [Figma plugin](https://www.figma.com/community/plugin/1695083364595026552), [all plugins and apps](https://blendicons.com/plugins?utm_source=github&utm_medium=readme&utm_campaign=blendicons-mcp)
 - [MCP page](https://blendicons.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=blendicons-mcp) · [MCP docs](https://blendicons.com/docs/mcp?utm_source=github&utm_medium=readme&utm_campaign=blendicons-mcp)
 - Questions or ideas: open an issue, or write to tal@adoric.com

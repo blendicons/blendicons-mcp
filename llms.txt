@@ -1,6 +1,6 @@
 # BlendIcons MCP
 
-> BlendIcons is a free icon library: 184K+ logo-free SVG icons in 8 matching styles. This repository is the BlendIcons MCP server guide and agent kit. The hosted remote MCP server is https://mcp.blendicons.com/mcp (Streamable HTTP, no key).
+> BlendIcons is a free icon library: 350K+ logo-free static and animated SVG icons in 8 matching styles. This repository is the BlendIcons MCP server guide and agent kit. The hosted remote MCP server is https://mcp.blendicons.com/mcp (Streamable HTTP, no key).
 
 ## Use it
 

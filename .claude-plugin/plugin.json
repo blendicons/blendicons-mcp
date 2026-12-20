@@ -1,0 +1,20 @@
+{
+  "name": "blendicons",
+  "version": "1.0.0",
+  "description": "Real, designer-made icons for AI coding agents: 350K+ static and animated BlendIcons in 8 unified styles through a free MCP server.",
+  "author": {
+    "name": "BlendIcons",
+    "url": "https://blendicons.com"
+  },
+  "homepage": "https://blendicons.com",
+  "repository": "https://github.com/blendicons/blendicons-mcp",
+  "license": "MIT",
+  "keywords": [
+    "icons",
+    "svg",
+    "mcp",
+    "animated-icons",
+    "design-system"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "blendicons",
+  "owner": {
+    "name": "BlendIcons",
+    "url": "https://blendicons.com"
+  },
+  "plugins": [
+    {
+      "name": "blendicons",
+      "source": "./",
+      "description": "Real, designer-made icons for AI coding agents: 350K+ static and animated BlendIcons in 8 unified styles through a free MCP server."
+    }
+  ]
+}
